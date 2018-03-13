@@ -1,0 +1,5 @@
+How can you make self-improvement REALLY pay off? Well, ya know how the world is into self-improvement books, apps and gadgets? Well this is not that kind of self-improvement. What if you could be enticed to improve in real-time by like-minded peers? Perhaps you would like to learn data analytics? Maybe your interest is in learning a new language or practicing the guitar? For the first time, you can meet up and practice on live video and collaborate with your team and be encouraged by the audience. 
+
+You may also be asked to complete an online treasure hunt to find a few complimentary websites that will assist you with your team's self-improvement efforts. In the end, you self-improvement goal transforms into a team collaboration that motivates you to come back and follow through until the goal is complete. 
+
+Those encouraging you may also be the very ones that benefit from your new found skills. For example, that parent who asked you to Ace the exam may send some "props" your way as a thank you! A dance coach may send "props" as they encourage you to master that last dance step. Our goal is to make self-improvement pay!
